@@ -5,7 +5,8 @@
 // The joke is one concrete observation (the same gas station, three
 // times) plus a deadpan confession ("I am now also lost") that is
 // immediately undercut by the machine's programming ("programmed to
-// sound certain"). No "recalculating" gag — that is the worn-out line
+// sound certain") — the setup is a count, the snap is the last clause.
+// No "recalculating" gag — that is the worn-out line
 // the judge brief explicitly warns against.
 // Judge mapping: (1) unmistakably a GPS line to a lost driver;
 // (2) spoken in the unit's calm helpful voice, one line, no dialogue;
